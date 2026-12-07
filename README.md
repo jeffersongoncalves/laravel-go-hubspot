@@ -2,6 +2,10 @@
 
 # Laravel Go HubSpot
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-hubspot?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-hubspot/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-hubspot/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-hubspot/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-hubspot?style=flat-square)](LICENSE.md)
+
 [HubSpot API](https://developers.hubspot.com/docs/api/overview) client for [Laravel for Go](https://go.laravel.com): CRM objects (contacts, companies, deals, tickets and custom objects) with search and associations, form submissions and marketing emails. Rate limited calls (429) are retried.
 
 Go port of [jeffersongoncalves/laravel-hubspot](https://github.com/jeffersongoncalves/laravel-hubspot).
